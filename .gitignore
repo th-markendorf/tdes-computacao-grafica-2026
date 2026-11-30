@@ -361,3 +361,9 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+# DLLs necessarias para executar (bin/Debug)
+!/bin/
+/bin/*
+!/bin/Debug/
+/bin/Debug/*
+!/bin/Debug/*.dll
